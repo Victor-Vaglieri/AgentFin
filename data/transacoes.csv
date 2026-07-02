@@ -1,0 +1,12 @@
+data,tipo,valor,saldo_apos,descricao,categoria
+2025-10-01,CREDITO,5000.00,5000.00,Salário,receita
+2025-10-02,DEBITO,1200.00,3800.00,Aluguel,moradia
+2025-10-03,DEBITO,450.00,3350.00,Supermercado,alimentacao
+2025-10-05,DEBITO,55.90,3294.10,Netflix,lazer
+2025-10-07,DEBITO,89.00,3205.10,Farmácia,saude
+2025-10-10,DEBITO,120.00,3085.10,Restaurante,alimentacao
+2025-10-12,DEBITO,45.00,3040.10,Uber,transporte
+2025-10-15,DEBITO,180.00,2860.10,Conta de Luz,moradia
+2025-10-20,DEBITO,99.00,2761.10,Academia,saude
+2025-10-25,DEBITO,250.00,2511.10,Combustível,transporte
+2025-10-28,CREDITO,15000.00,17511.10,Recebimento Bônus,receita
